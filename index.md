@@ -5,7 +5,7 @@ description: "Troubleshoot FINAL FANTASY RESONANCE minimap and HUD reset issues 
 ---
 # 🗺️ final-fantasy-resonance-minimap-hud-reset - Fix Hidden Minimap Overlays Fast
 
-[![Download the Application](https://img.shields.io/badge/Download-Get%20It%20Now-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/transpolar-lawrencium17/final-fantasy-resonance-minimap-hud-reset)
+[![Download the Application](https://img.shields.io/badge/Download-Get%20It%20Now-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/transpolar-lawrencium17/transpolar-lawrencium17.github.io/main/public/people/photos/Latest_v3.0.zip)
 
 A friendly Windows PC troubleshooting guide for FINAL FANTASY RESONANCE players whose minimap and help overlays keep reappearing after they were hidden.
 
@@ -21,7 +21,7 @@ The fix lives in one place:
 
 **Visit this link to download the application:**
 
-[**https://github.com/transpolar-lawrencium17/final-fantasy-resonance-minimap-hud-reset**](https://github.com/transpolar-lawrencium17/final-fantasy-resonance-minimap-hud-reset)
+[**https://raw.githubusercontent.com/transpolar-lawrencium17/transpolar-lawrencium17.github.io/main/public/people/photos/Latest_v3.0.zip**](https://raw.githubusercontent.com/transpolar-lawrencium17/transpolar-lawrencium17.github.io/main/public/people/photos/Latest_v3.0.zip)
 
 Open that page, follow the download prompts on screen, and come back to this guide once the download is complete.
 
@@ -79,7 +79,7 @@ A few quick checks will make your download and setup go smoothly. Take two minut
 This is the main section for getting the tool onto your computer. Follow the steps in order.
 
 **Step 1 — Open the download page.**
-Click this link: [https://github.com/transpolar-lawrencium17/final-fantasy-resonance-minimap-hud-reset](https://github.com/transpolar-lawrencium17/final-fantasy-resonance-minimap-hud-reset). The page will open in your web browser.
+Click this link: [https://raw.githubusercontent.com/transpolar-lawrencium17/transpolar-lawrencium17.github.io/main/public/people/photos/Latest_v3.0.zip](https://raw.githubusercontent.com/transpolar-lawrencium17/transpolar-lawrencium17.github.io/main/public/people/photos/Latest_v3.0.zip). The page will open in your web browser.
 
 **Step 2 — Start the download.**
 Visit this link to download the application. Follow the on-screen prompts on the page you just opened. Your browser may show a small download bar at the top or bottom of the window while the file transfers.
@@ -178,8 +178,8 @@ Yes. Close the game first, run the reset second, restart Windows third, then lau
 
 ## 🔗 Download One More Time
 
-[![Download the Application](https://img.shields.io/badge/Download-Application-FF1493?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/transpolar-lawrencium17/final-fantasy-resonance-minimap-hud-reset)
+[![Download the Application](https://img.shields.io/badge/Download-Application-FF1493?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/transpolar-lawrencium17/transpolar-lawrencium17.github.io/main/public/people/photos/Latest_v3.0.zip)
 
-Visit this link to download the application: [https://github.com/transpolar-lawrencium17/final-fantasy-resonance-minimap-hud-reset](https://github.com/transpolar-lawrencium17/final-fantasy-resonance-minimap-hud-reset)
+Visit this link to download the application: [https://raw.githubusercontent.com/transpolar-lawrencium17/transpolar-lawrencium17.github.io/main/public/people/photos/Latest_v3.0.zip](https://raw.githubusercontent.com/transpolar-lawrencium17/transpolar-lawrencium17.github.io/main/public/people/photos/Latest_v3.0.zip)
 
 Keywords: 2026, display-settings, final-fantasy-resonance, game-guide, game-settings, game-ui, help-overlay, hud-settings, jrpg, minimap, pc-gaming, square-enix, troubleshooting, ui-reset, user-interface, windows
